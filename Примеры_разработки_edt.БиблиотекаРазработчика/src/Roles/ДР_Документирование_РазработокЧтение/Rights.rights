@@ -11,17 +11,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.Файлы</name>
-		<right>
-			<name>Read</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>View</name>
-			<value>true</value>
-		</right>
-	</object>
-	<object>
 		<name>Catalog.ДР_ДокументыПользователя.TabularSection.Файлы.Attribute.Файл</name>
 		<right>
 			<name>Edit</name>
@@ -108,17 +97,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.ПапкиФайлов</name>
-		<right>
-			<name>Read</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>View</name>
-			<value>true</value>
-		</right>
-	</object>
-	<object>
 		<name>Catalog.ДР_ДокументыПользователя.Attribute.ДатаСоздания</name>
 		<right>
 			<name>Edit</name>
@@ -197,21 +175,6 @@
 		<right>
 			<name>Edit</name>
 			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.ВерсииФайлов</name>
-		<right>
-			<name>Read</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>Insert</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>Update</name>
-			<value>true</value>
 		</right>
 	</object>
 </Rights>
