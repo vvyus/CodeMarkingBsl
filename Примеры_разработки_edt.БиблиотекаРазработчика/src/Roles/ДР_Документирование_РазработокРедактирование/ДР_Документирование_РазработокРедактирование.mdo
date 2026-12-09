@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="bad967c3-d982-4075-80f3-38400f509751">
-  <name>БР_Библиотека_КодаРедактирование</name>
+  <name>ДР_Документирование_РазработокРедактирование</name>
   <synonym>
     <key>ru</key>
-    <value>Библиотека кода (полный доступ)</value>
+    <value>Документирование разработок (полный доступ)</value>
   </synonym>
 </mdclass:Role>

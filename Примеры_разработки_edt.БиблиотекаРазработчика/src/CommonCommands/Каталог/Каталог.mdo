@@ -3,8 +3,8 @@
   <name>Каталог</name>
   <synonym>
     <key>ru</key>
-    <value>Документирование</value>
+    <value>Документы пользователя</value>
   </synonym>
-  <group>CommandGroup.БР_БиблиотекаКода</group>
+  <group>CommandGroup.ДР_ДокументированиеРазработок</group>
   <representation>Auto</representation>
 </mdclass:CommonCommand>

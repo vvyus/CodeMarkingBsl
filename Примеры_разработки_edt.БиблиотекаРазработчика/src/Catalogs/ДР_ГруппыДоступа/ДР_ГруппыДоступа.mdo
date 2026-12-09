@@ -7,14 +7,14 @@
     <listType typeId="38971317-6742-4d55-b1ef-4a7222ad029f" valueTypeId="c6bfe2af-b110-4582-bfe5-ad42f33cad47"/>
     <managerType typeId="3d25bd1a-72c1-4438-ae40-cdafafc5b353" valueTypeId="e51227f1-1c97-412b-8992-07d0a7458b25"/>
   </producedTypes>
-  <name>БР_ГруппыДоступа</name>
+  <name>ДР_ГруппыДоступа</name>
   <synonym>
     <key>ru</key>
-    <value>Группы доступа (библиотека кода)</value>
+    <value>Группы доступа (документирование разработок)</value>
   </synonym>
   <useStandardCommands>true</useStandardCommands>
-  <inputByString>Catalog.БР_ГруппыДоступа.StandardAttribute.Description</inputByString>
-  <inputByString>Catalog.БР_ГруппыДоступа.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.ДР_ГруппыДоступа.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.ДР_ГруппыДоступа.StandardAttribute.Code</inputByString>
   <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
   <standardAttributes>
     <dataHistory>Use</dataHistory>

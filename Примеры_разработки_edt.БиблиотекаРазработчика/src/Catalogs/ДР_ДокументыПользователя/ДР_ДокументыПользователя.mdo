@@ -7,12 +7,12 @@
     <listType typeId="6a946dea-7838-4570-ae28-cdb1190739dc" valueTypeId="e28619f5-9e4d-4a8e-965a-1c9e8fe8aa5a"/>
     <managerType typeId="4e188e0c-fa43-4370-ae49-acaed5012b77" valueTypeId="b0da555b-7dba-430b-8745-d6ea17ceef49"/>
   </producedTypes>
-  <name>БР_СписокДокументов</name>
+  <name>ДР_ДокументыПользователя</name>
   <synonym>
     <key>ru</key>
-    <value>Список примеров разработки</value>
+    <value>Документы пользователя</value>
   </synonym>
-  <inputByString>Catalog.БР_СписокДокументов.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.ДР_ДокументыПользователя.StandardAttribute.Description</inputByString>
   <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
   <createOnInput>Use</createOnInput>
   <dataLockControlMode>Managed</dataLockControlMode>
@@ -30,8 +30,8 @@
   <defaultPresentation>AsDescription</defaultPresentation>
   <editType>InDialog</editType>
   <choiceMode>BothWays</choiceMode>
-  <defaultFolderForm>Catalog.БР_СписокДокументов.Form.ФормаГруппы</defaultFolderForm>
-  <defaultListForm>Catalog.БР_СписокДокументов.Form.ФормаСписка</defaultListForm>
+  <defaultFolderForm>Catalog.ДР_ДокументыПользователя.Form.ФормаГруппы</defaultFolderForm>
+  <defaultListForm>Catalog.ДР_ДокументыПользователя.Form.ФормаСписка</defaultListForm>
   <attributes uuid="617d3fa5-824e-45e4-9e67-a1d05fc3054c">
     <name>ХранилищеОписания</name>
     <synonym>
@@ -135,7 +135,7 @@
       <value>Группа доступа</value>
     </synonym>
     <type>
-      <types>CatalogRef.БР_ГруппыДоступа</types>
+      <types>CatalogRef.ДР_ГруппыДоступа</types>
     </type>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>

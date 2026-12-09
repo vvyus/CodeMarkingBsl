@@ -10,7 +10,7 @@
     <typeExtension>
       <types>
         <state>Extended</state>
-        <type>CatalogRef.БР_СписокДокументов</type>
+        <type>CatalogRef.ДР_ДокументыПользователя</type>
       </types>
     </typeExtension>
   </extension>

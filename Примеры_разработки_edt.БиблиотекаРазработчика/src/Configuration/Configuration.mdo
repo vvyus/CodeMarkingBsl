@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <mdclass:Configuration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="457dacf5-a8ee-4347-946c-3ae78e7d9d5f">
-  <name>БиблиотекаРазработчика</name>
+  <name>ДокументированиеРазработок</name>
   <synonym>
     <key>ru</key>
-    <value>Библиотека разработчика</value>
+    <value>Документирование разработок</value>
   </synonym>
   <objectBelonging>Adopted</objectBelonging>
   <extension xsi:type="mdclassExtension:ConfigurationExtension">
@@ -19,14 +19,14 @@
   <containedObjects classId="e68182ea-4237-4383-967f-90c1e3370bc7" objectId="586bde40-85fa-461e-a32c-c2bf114b7b3c"/>
   <containedObjects classId="fb282519-d103-4dd3-bc12-cb271d631dfc" objectId="875a1b2b-4547-4465-8967-8e0aaeddae35"/>
   <keepMappingToExtendedConfigurationObjectsByIDs>true</keepMappingToExtendedConfigurationObjectsByIDs>
-  <namePrefix>БР_</namePrefix>
+  <namePrefix>ДР_</namePrefix>
   <configurationExtensionCompatibilityMode>8.3.20</configurationExtensionCompatibilityMode>
   <configurationExtensionPurpose>Customization</configurationExtensionPurpose>
   <defaultRunMode>ManagedApplication</defaultRunMode>
   <usePurposes>PersonalComputer</usePurposes>
   <scriptVariant>Russian</scriptVariant>
   <vendor>Вячеслав Селиванов</vendor>
-  <version>0.0.0.5</version>
+  <version>0.0.0.6</version>
   <languages uuid="59070850-5447-4973-a4be-f465c0417908">
     <name>Русский</name>
     <objectBelonging>Adopted</objectBelonging>
@@ -37,21 +37,21 @@
   </languages>
   <subsystems>Subsystem.Администрирование</subsystems>
   <commonPictures>CommonPicture.ПиктограммыЭлементов</commonPictures>
-  <roles>Role.БР_Библиотека_КодаЧтение</roles>
-  <roles>Role.БР_Библиотека_КодаРедактирование</roles>
+  <roles>Role.ДР_Документирование_РазработокЧтение</roles>
+  <roles>Role.ДР_Документирование_РазработокРедактирование</roles>
   <roles>Role.ПолныеПрава</roles>
   <commonModules>CommonModule.ПользователиСлужебныйКлиент</commonModules>
   <definedTypes>DefinedType.ВладелецФайлов</definedTypes>
   <definedTypes>DefinedType.ВладелецПрисоединенныхФайлов</definedTypes>
   <commonCommands>CommonCommand.Каталог</commonCommands>
-  <commandGroups>CommandGroup.БР_БиблиотекаКода</commandGroups>
-  <catalogs>Catalog.БР_СписокДокументов</catalogs>
+  <commandGroups>CommandGroup.ДР_ДокументированиеРазработок</commandGroups>
+  <catalogs>Catalog.ДР_ДокументыПользователя</catalogs>
   <catalogs>Catalog.Файлы</catalogs>
   <catalogs>Catalog.Пользователи</catalogs>
   <catalogs>Catalog.ПапкиФайлов</catalogs>
   <catalogs>Catalog.ВерсииФайлов</catalogs>
   <catalogs>Catalog.ГруппыПользователей</catalogs>
-  <catalogs>Catalog.БР_ГруппыДоступа</catalogs>
+  <catalogs>Catalog.ДР_ГруппыДоступа</catalogs>
   <dataProcessors>DataProcessor.РедакторКодаBslПример</dataProcessors>
   <dataProcessors>DataProcessor.УдалениеПомеченныхОбъектов</dataProcessors>
 </mdclass:Configuration>
