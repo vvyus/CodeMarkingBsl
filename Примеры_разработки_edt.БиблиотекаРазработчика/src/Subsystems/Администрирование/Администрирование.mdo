@@ -7,13 +7,13 @@
     <commandInterface>Extended</commandInterface>
   </extension>
   <content>CommonCommand.Каталог</content>
-  <content>CommandGroup.БР_БиблиотекаКода</content>
-  <content>Catalog.БР_СписокДокументов</content>
-  <content>Catalog.БР_ГруппыДоступа</content>
+  <content>CommandGroup.ДР_ДокументированиеРазработок</content>
+  <content>Catalog.ДР_ДокументыПользователя</content>
+  <content>Catalog.ДР_ГруппыДоступа</content>
   <content>DataProcessor.РедакторКодаBslПример</content>
   <content>CommonModule.ПользователиСлужебныйКлиент</content>
-  <content>Role.БР_Библиотека_КодаЧтение</content>
-  <content>Role.БР_Библиотека_КодаРедактирование</content>
+  <content>Role.ДР_Документирование_РазработокЧтение</content>
+  <content>Role.ДР_Документирование_РазработокРедактирование</content>
   <content>Role.ПолныеПрава</content>
   <content>DefinedType.ВладелецФайлов</content>
   <content>DefinedType.ВладелецПрисоединенныхФайлов</content>

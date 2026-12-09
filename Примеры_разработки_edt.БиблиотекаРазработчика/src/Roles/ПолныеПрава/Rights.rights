@@ -11,7 +11,7 @@
 		</right>
 	</object>
 	<object>
-		<name>Configuration.БиблиотекаРазработчика</name>
+		<name>Configuration.ДокументированиеРазработок</name>
 		<right>
 			<name>MainWindowModeNormal</name>
 			<value>true</value>
@@ -49,7 +49,7 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.БР_СписокДокументов</name>
+		<name>Catalog.ДР_ДокументыПользователя</name>
 		<right>
 			<name>Read</name>
 			<value>true</value>

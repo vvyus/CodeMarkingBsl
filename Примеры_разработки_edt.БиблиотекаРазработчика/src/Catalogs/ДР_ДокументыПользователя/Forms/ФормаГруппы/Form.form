@@ -140,7 +140,7 @@
     <name>Объект</name>
     <id>1</id>
     <valueType>
-      <types>CatalogObject.БР_СписокДокументов</types>
+      <types>CatalogObject.ДР_ДокументыПользователя</types>
     </valueType>
     <view>
       <common>true</common>

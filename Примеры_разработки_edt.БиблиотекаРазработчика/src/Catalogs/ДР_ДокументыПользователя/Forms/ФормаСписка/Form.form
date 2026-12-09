@@ -990,7 +990,7 @@
     </edit>
     <main>true</main>
     <extInfo xsi:type="form:DynamicListExtInfo">
-      <mainTable>Catalog.БР_СписокДокументов</mainTable>
+      <mainTable>Catalog.ДР_ДокументыПользователя</mainTable>
       <dynamicDataRead>true</dynamicDataRead>
       <autoFillAvailableFields>true</autoFillAvailableFields>
       <autoSaveUserSettings>true</autoSaveUserSettings>
@@ -1005,7 +1005,7 @@
     </title>
     <id>2</id>
     <valueType>
-      <types>CatalogRef.БР_СписокДокументов</types>
+      <types>CatalogRef.ДР_ДокументыПользователя</types>
     </valueType>
     <view>
       <common>true</common>
