@@ -128,21 +128,6 @@
     <fullTextSearch>Use</fullTextSearch>
     <dataHistory>Use</dataHistory>
   </attributes>
-  <attributes uuid="af7309a7-79c2-4276-9477-a83a6059e702">
-    <name>ГруппаДоступа</name>
-    <synonym>
-      <key>ru</key>
-      <value>Группа доступа</value>
-    </synonym>
-    <type>
-      <types>CatalogRef.ДР_ГруппыДоступа</types>
-    </type>
-    <minValue xsi:type="core:UndefinedValue"/>
-    <maxValue xsi:type="core:UndefinedValue"/>
-    <fillValue xsi:type="core:UndefinedValue"/>
-    <fullTextSearch>Use</fullTextSearch>
-    <dataHistory>Use</dataHistory>
-  </attributes>
   <tabularSections uuid="a0f14239-2dc8-49a4-b608-3e2bca98d160">
     <producedTypes>
       <objectType typeId="7e36830f-70e7-4d38-b8d3-2af8a743c3f7" valueTypeId="fb9ba476-75c1-43ea-af7a-a7c239501b43"/>

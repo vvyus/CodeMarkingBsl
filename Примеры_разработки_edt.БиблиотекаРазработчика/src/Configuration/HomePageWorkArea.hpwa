@@ -5,9 +5,7 @@
     <items>
       <form>Catalog.ДР_ДокументыПользователя.Form.ФормаСписка</form>
       <height>10</height>
-      <visibility>
-        <common>true</common>
-      </visibility>
+      <visibility/>
     </items>
   </columns>
   <columns/>
