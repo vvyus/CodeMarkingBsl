@@ -39,7 +39,6 @@
   <commonPictures>CommonPicture.ПиктограммыЭлементов</commonPictures>
   <roles>Role.ДР_Документирование_РазработокЧтение</roles>
   <roles>Role.ДР_Документирование_РазработокРедактирование</roles>
-  <roles>Role.ПолныеПрава</roles>
   <commonModules>CommonModule.ПользователиСлужебныйКлиент</commonModules>
   <definedTypes>DefinedType.ВладелецФайлов</definedTypes>
   <definedTypes>DefinedType.ВладелецПрисоединенныхФайлов</definedTypes>
@@ -50,8 +49,6 @@
   <catalogs>Catalog.Пользователи</catalogs>
   <catalogs>Catalog.ПапкиФайлов</catalogs>
   <catalogs>Catalog.ВерсииФайлов</catalogs>
-  <catalogs>Catalog.ГруппыПользователей</catalogs>
-  <catalogs>Catalog.ДР_ГруппыДоступа</catalogs>
   <dataProcessors>DataProcessor.РедакторКодаBslПример</dataProcessors>
   <dataProcessors>DataProcessor.УдалениеПомеченныхОбъектов</dataProcessors>
 </mdclass:Configuration>
