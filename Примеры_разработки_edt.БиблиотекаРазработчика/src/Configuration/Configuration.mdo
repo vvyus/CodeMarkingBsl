@@ -26,7 +26,7 @@
   <usePurposes>PersonalComputer</usePurposes>
   <scriptVariant>Russian</scriptVariant>
   <vendor>Вячеслав Селиванов</vendor>
-  <version>0.0.0.7</version>
+  <version>0.0.0.8</version>
   <languages uuid="59070850-5447-4973-a4be-f465c0417908">
     <name>Русский</name>
     <objectBelonging>Adopted</objectBelonging>
